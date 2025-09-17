@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather & Greeting App</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">WeatherX</div>
+      <ul class="nav-links">
+          <a href="#" target="_blank" class="btn-primary">
+           🧑‍💻 Source Code
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to WeatherX 🌤️</h1>
+      <p class="project-description">
+        A hands-on project showcasing CI/CD with GitHub Actions, automated testing and coverage reporting, Docker-based deployments, branch-driven workflows, and Agile team integration</a>.
+      </p>
+    </section>
+
+    <section class="weather">
+      <h2>Current Weather</h2>
+
+      <form onsubmit="event.preventDefault(); fetchCurrentWeather();">
+        <input type="text" id="city-input" placeholder="Enter city name" />
+        <button type="submit">Check Weather</button>
+      </form>
+
+      <p id="current-weather">Enter a city to see the weather.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <p>
+    &copy; 2025 
+    <a href="#" target="_blank" rel="noopener noreferrer">👨‍💻 Doyin ELUGBADEBO</a> 
+    | app version 1.0.1
+  </p>
+</footer>
+
+  <script src="bundle.js"></script>
+</body>
+</html>
